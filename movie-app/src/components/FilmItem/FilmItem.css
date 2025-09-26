@@ -1,0 +1,79 @@
+.box_film {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px 0;
+}
+
+.film_item {
+  position: relative;
+  width: 208px;
+  height: 296px;
+  border-radius: 12px;
+  overflow: visible;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.film_item:hover {
+  transform: scale(1.05);
+  z-index: 10;
+}
+
+.poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.film_popup {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 225px;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 10;
+}
+
+.film_item:hover .film_popup {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, -10px); /* Mượt hơn, nhích nhẹ lên khi hover */
+}
+.film_popup video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.film_info_hover {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 8px 10px;
+  color: #fff;
+  background: #9ecdf4;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.watch_now {
+  margin-top: 6px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #228ee5;
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
